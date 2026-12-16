@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+<rect width="400" height="420" fill="#e5eafb"/>
+<circle cx="200" cy="170" r="119" fill="#ffffff" opacity=".48"/>
+<path d="M70 420c8-93 53-145 130-145s122 52 130 145" fill="#5474a6"/>
+<path d="M164 259h72v55c-12 18-60 18-72 0z" fill="#d99c75"/>
+<ellipse cx="200" cy="183" rx="75" ry="91" fill="#d99c75"/>
+<path d="M125 184c-8-74 22-122 77-122 56 0 84 47 73 120-10-29-24-46-47-58-25 28-64 39-103 39z" fill="#342d2a"/>
+<path d="M157 181c9-6 19-6 28 0M215 181c9-6 19-6 28 0" stroke="#523d36" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M187 222c8 7 18 7 26 0" stroke="#9d5f57" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M170 294l30 31 30-31" fill="#ffffff" opacity=".9"/>
+<path d="M148 420l20-101 32 25 32-25 20 101" fill="#263f63" opacity=".42"/>
+<rect x="25" y="25" width="350" height="370" rx="24" fill="none" stroke="#ffffff" stroke-width="5" opacity=".7"/>
+<text x="200" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#244357">Head of Department portrait placeholder</text>
+</svg>
